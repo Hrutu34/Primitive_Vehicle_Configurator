@@ -4,6 +4,7 @@ import com.primitive.configurator.domain.Vehicle;
 import com.primitive.configurator.repository.VehicleRepository;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.lang.NonNull;
 
 import java.util.List;
 
@@ -23,7 +24,7 @@ public class VehicleController {
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<Vehicle> get(@PathVariable String id) {
+    public ResponseEntity<Vehicle> get(@PathVariable @NonNull String id) {
         return vehicleRepository.findById(id)
                 .map(ResponseEntity::ok)
                 .orElse(ResponseEntity.notFound().build());
