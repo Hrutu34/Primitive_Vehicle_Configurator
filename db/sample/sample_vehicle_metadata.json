@@ -1,0 +1,36 @@
+{
+  "vehicleId": "example-sedan-2026",
+  "brand": "Aurora",
+  "model": "Aurora A1",
+  "category": "Sedan",
+  "basePrice": 49999.00,
+  "assets": {
+    "glb": "assets/aurora/a1/model.glb",
+    "hdr": "assets/aurora/a1/env.hdr",
+    "thumbnail": "assets/aurora/a1/thumb.jpg"
+  },
+  "configurations": {
+    "colors": [
+      {"id": "color-1", "name": "Arctic White", "type": "solid", "price": 0},
+      {"id": "color-2", "name": "Graphite Metallic", "type": "metallic", "price": 1250}
+    ],
+    "wheels": [
+      {"id": "wheel-1", "name": "18in Standard", "diameter": 18, "price": 0},
+      {"id": "wheel-2", "name": "20in Sport", "diameter": 20, "price": 2500}
+    ],
+    "interiors": [
+      {"id": "int-1", "name": "Cloth Standard", "price": 0},
+      {"id": "int-2", "name": "Leather Premium", "price": 3500}
+    ],
+    "engines": [
+      {"id": "eng-1", "name": "2.0T Petrol", "type": "petrol", "horsepower": 250, "price": 0},
+      {"id": "eng-2", "name": "Electric Drive 300", "type": "electric", "horsepower": 300, "range_km": 480, "price": 8000}
+    ],
+    "packages": [
+      {"id": "pkg-1", "name": "Technology Package", "items": ["HUD","Premium Audio"], "price": 2000}
+    ],
+    "accessories": [
+      {"id": "acc-1", "name": "Carbon Spoiler", "price": 800}
+    ]
+  }
+}

@@ -3,6 +3,9 @@ import Viewer from './components/Viewer'
 import ConfigPanel from './components/ConfigPanel'
 
 export default function App() {
+  React.useEffect(() => {
+    console.log('[frontend] App mounted')
+  }, [])
   return (
     <div className="min-h-screen bg-gradient-to-b from-[#071028] to-[#0b1220] text-white">
       <header className="p-4 flex items-center justify-between">

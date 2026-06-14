@@ -7,6 +7,14 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- Visible fallback if JS fails or bundle has runtime errors -->
+    <div id="static-fallback" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#071028,#0b1220);color:#fff;font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;z-index:9999;">
+      <div style="text-align:center;opacity:0.95;">
+        <h1 style="font-size:20px;margin:0 0 8px;">Dev server running — static fallback</h1>
+        <p style="margin:0 0 12px;opacity:0.8">If you still see this message after the app loads, check the browser console for errors.</p>
+        <p style="font-size:12px;opacity:0.7">Vite + React app should replace this when JS executes.</p>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
