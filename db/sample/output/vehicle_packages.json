@@ -1,0 +1,222 @@
+[
+  {
+    "id": "e0d65e24-2392-4fe7-a52e-32ba8eb071d4",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "6aade962-6c40-4285-a514-68f0cab2c75b",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "2a1ece3c-3d03-4b37-bf44-c1a705ea185c",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "51eab71b-6423-4276-b533-cf08475878f3",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "9376afd0-7dd7-4136-bd9e-c9d9bd838c85",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "4300ebce-5cbf-48f3-a667-590c7fd1324a",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "d0bab347-39da-497b-bc98-9f73f141e9ad",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "d16b963d-245b-4544-8918-2464ef384031",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "36793641-9d50-4532-ab8d-0e2911bade80",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "3109c66c-9bf9-4784-aa3d-c5c6ee9621ec",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "e7914d77-e685-4f5f-855e-0706c86c6632",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "61febd92-ab19-4d42-b80d-a72b12ba2777",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "ea472ee3-4330-438e-9733-1376b62728e3",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "29e32126-6f75-413d-b482-50fd85731488",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "33be038c-dc2d-49d1-866d-43ec2717a945",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "1d3a7c88-56ec-426b-ac6e-c4251b84df5a",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "da64ee63-f337-41fc-b89e-78cda64b1a56",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "b48916f0-064d-4da3-be5c-31aec03e9add",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "7f980d6e-07e1-4d64-9359-606df5c4e9c1",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Technology Package",
+    "items": [
+      "HUD",
+      "Premium Audio"
+    ],
+    "price": 2000,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "59ffb75d-fffc-4aa9-8f9e-65b60e6b3614",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Sport Package",
+    "items": [
+      "Adaptive Suspension",
+      "Sport Brakes"
+    ],
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  }
+]

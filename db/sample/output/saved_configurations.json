@@ -1,0 +1,178 @@
+[
+  {
+    "id": "373de29d-7e14-4d6f-ae45-2ca7847dc00f",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "config_key": "8677D878",
+    "payload": {
+      "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+      "color": "Graphite Metallic",
+      "wheels": "18in Standard",
+      "interior": "Leather Premium",
+      "engine": "2.5 Hybrid",
+      "packages": []
+    },
+    "price": 53455,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "af8af966-9383-4792-9c15-246fb13407d2",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "config_key": "4C2BFE37",
+    "payload": {
+      "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+      "color": "Graphite Metallic",
+      "wheels": "20in Performance",
+      "interior": "Leather Premium",
+      "engine": "2.5 Hybrid",
+      "packages": [
+        "S"
+      ]
+    },
+    "price": 77339,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "4e50fcbf-4c10-4186-b816-7ffdc63ee084",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "config_key": "68C65E11",
+    "payload": {
+      "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+      "color": "Graphite Metallic",
+      "wheels": "20in Performance",
+      "interior": "Alcantara Sport",
+      "engine": "Electric Drive 300",
+      "packages": []
+    },
+    "price": 59576,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "5f234ae7-3772-400c-83d9-cc8da41b652c",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "config_key": "E3FB5B4C",
+    "payload": {
+      "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+      "color": "Sunset Pearl",
+      "wheels": "19in Sport",
+      "interior": "Cloth Standard",
+      "engine": "2.0T Petrol",
+      "packages": []
+    },
+    "price": 76488,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "7a1a7267-a910-4bd9-9661-9f46282f3191",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "config_key": "B354E8D9",
+    "payload": {
+      "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+      "color": "Graphite Metallic",
+      "wheels": "20in Performance",
+      "interior": "Cloth Standard",
+      "engine": "Electric Drive 300",
+      "packages": []
+    },
+    "price": 41039,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "d3597cd0-01db-4a03-9fbf-62dbd8a6449a",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "config_key": "DCB600BA",
+    "payload": {
+      "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+      "color": "Sunset Pearl",
+      "wheels": "20in Performance",
+      "interior": "Leather Premium",
+      "engine": "Electric Drive 300",
+      "packages": [
+        "T"
+      ]
+    },
+    "price": 51875,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "88460da3-1f57-45a0-930b-33375f4878d3",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "config_key": "AF7DA125",
+    "payload": {
+      "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+      "color": "Matte Onyx",
+      "wheels": "18in Standard",
+      "interior": "Leather Premium",
+      "engine": "2.5 Hybrid",
+      "packages": []
+    },
+    "price": 40052,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "35724364-713c-4e3e-8f3d-14da1ed34969",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "config_key": "187A22DF",
+    "payload": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+      "color": "Graphite Metallic",
+      "wheels": "20in Performance",
+      "interior": "Cloth Standard",
+      "engine": "Electric Drive 300",
+      "packages": []
+    },
+    "price": 68316,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "92b3b881-262b-41bb-9361-ea58fe87fe88",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "config_key": "01AC3E20",
+    "payload": {
+      "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+      "color": "Graphite Metallic",
+      "wheels": "19in Sport",
+      "interior": "Cloth Standard",
+      "engine": "Electric Drive 300",
+      "packages": [
+        "T"
+      ]
+    },
+    "price": 69812,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "ebcefc8d-425b-4c10-a4cb-c34f28efd3eb",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "config_key": "44A6E34F",
+    "payload": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+      "color": "Arctic White",
+      "wheels": "18in Standard",
+      "interior": "Leather Premium",
+      "engine": "2.5 Hybrid",
+      "packages": []
+    },
+    "price": 78945,
+    "is_public": false,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  }
+]

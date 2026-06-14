@@ -1,0 +1,302 @@
+[
+  {
+    "id": "e439cd6c-7529-40e8-8a4a-7a64882095e4",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "da2896e0-5dc8-468a-93b6-ddd177a99a41",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "4e895f8c-8bd5-4dd1-a065-3837721eae39",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "d85f35e0-905d-4172-9287-c23cbd42f86b",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "e74b5ae7-5b15-4770-88ed-20feb79be8b0",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "6f68268e-935b-4f5b-b17e-3088d4a3193c",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "7842fcae-0254-4a11-9367-c9d60cf01ea4",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "88747114-d931-4c58-b40d-0e39ff63c323",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "fb5b05d5-72b4-45a9-9e0e-00ba0e2e8242",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "deb2f50f-dd9d-4519-903c-969f8e2dada6",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "b4e517d3-f8f9-434a-b927-2bfd31e3446b",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "84f475ec-9568-4c43-8393-f00ec31b053d",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "b6054d61-faff-475d-a1ce-509fe87a5809",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "2b1adbfe-3887-4a0b-a3bb-051dda9019eb",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "5029022a-9580-4a63-9f53-d9cac99bf66f",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "93341858-c218-4d97-addc-1c897e1d505a",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "c7511e8a-67a5-4d2e-8b44-60bac55b0241",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "fb947fdc-adb2-4407-85bf-222517ac8a10",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "94e7ee24-eee0-474c-8912-1cec18c5bad4",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "5318bd94-e4d0-4a20-b64d-a865e00d77f7",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "6257c95e-7409-4086-abd0-b5dfa2137a7b",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "ccc506bb-467c-41fc-a4a6-d3d13ec4f0c1",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "663cbbd1-e1d1-4a87-94d4-bb9c4c334194",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "cfdbece2-14d3-469b-8a7c-f08e61a53492",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "56f2b81a-aa5d-4507-bdf7-48a6a30b59b2",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "86eb7a15-b768-49c5-99e6-c3493dd6fe16",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "18161846-4635-451d-899a-aeba8045d0c8",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "56458aab-de37-4f72-98eb-b81f347e80b1",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Cloth Standard",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "37d96ab1-2fd9-46fe-8244-d75f24444b05",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Leather Premium",
+    "materials": {
+      "seat": "leather"
+    },
+    "price": 3500,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "98da32bd-9ead-43a9-8545-82de34747f4d",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Alcantara Sport",
+    "materials": {
+      "seat": "cloth"
+    },
+    "price": 4500,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  }
+]

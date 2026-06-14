@@ -1,0 +1,452 @@
+[
+  {
+    "id": "85e5a209-8c01-43aa-b9c0-62c87e8d1c52",
+    "event_type": "view_vehicle",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "f9122d03-f466-44eb-8e64-471ef8ebec74",
+    "event_type": "view_vehicle",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "bec44c2b-b8a3-47c8-a6a5-af8fec6dc6ce",
+    "event_type": "start_config",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "aad8c3a5-0df2-42db-a150-1c71c9ce4083",
+    "event_type": "start_config",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "20213291-d05b-432e-914c-5d95a2b842ba",
+    "event_type": "request_quote",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "e32d436a-756b-4b56-b1df-449820f39ea6",
+    "event_type": "start_config",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "59f14745-d731-42df-836a-4802eed3dac5",
+    "event_type": "save_config",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "1b37ad26-232a-4a8a-9965-f3412eba3ad0",
+    "event_type": "request_quote",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "be22578c-166e-44e0-8628-d5b5d96451e6",
+    "event_type": "start_config",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "aae195e9-32e7-430a-b9e2-010d2ce6da51",
+    "event_type": "view_vehicle",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "747934d4-1475-4f6b-a1e4-03a1766cdd6f",
+    "event_type": "start_config",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54"
+    },
+    "occurred_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "fa579f23-b071-453f-8bea-759480b7490b",
+    "event_type": "view_vehicle",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "4cc9d248-e211-4ee7-ae99-2ee376bda952",
+    "event_type": "start_config",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "2eaf8674-766f-4ba2-ac00-07100efc9ac6",
+    "event_type": "save_config",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "949f4614-7ac0-4137-b311-f11abf501a6a",
+    "event_type": "start_config",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "671dbb79-1893-4752-99c5-bc75edec60c9",
+    "event_type": "start_config",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "96f109ba-953f-4480-bec9-ef5f67d96fdd",
+    "event_type": "request_quote",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "289fb98a-43a3-427a-9caa-3d3d850a76ff",
+    "event_type": "request_quote",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "d139d2a0-6d2e-4c3e-bb75-b9ab2d59732d",
+    "event_type": "view_vehicle",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "properties": {
+      "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "3f535fb4-539f-41b8-a1ab-127c138604ab",
+    "event_type": "request_quote",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "properties": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "10326427-51bc-423e-bcdc-c40d6c1d63b2",
+    "event_type": "view_vehicle",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "bca292f9-ffec-4522-9704-9faaf958ccac",
+    "event_type": "request_quote",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "7051c009-9e72-4715-bb5c-ce91fbbecad8",
+    "event_type": "start_config",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "9d832a03-e545-46fc-b6ee-398df587e0dc",
+    "event_type": "request_quote",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "5d0d25f8-e4fb-4e57-9949-9d8dfe5db6da",
+    "event_type": "start_config",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "5d0c9623-0a4a-482d-80b7-da8b2fa7f155",
+    "event_type": "start_config",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "a79e0c96-4897-428a-938f-1ef589169c7a",
+    "event_type": "view_vehicle",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "a19915e9-4705-4df7-92f2-0ce3d97e960a",
+    "event_type": "view_vehicle",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "690df0c1-7f72-4552-8ed2-21d73321c590",
+    "event_type": "start_config",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "properties": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "627718c6-18fd-4da6-89f0-f881cb24c97e",
+    "event_type": "request_quote",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "d95c56cd-54c0-4aba-8c7b-5b9820a5873d",
+    "event_type": "view_vehicle",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "3804621d-8d02-410e-a20c-8b12d515913e",
+    "event_type": "view_vehicle",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "properties": {
+      "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "41b3ca99-3cc5-44c9-bcf6-cbdf8d65d577",
+    "event_type": "request_quote",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "3ca30f8b-cd72-4a71-b9d0-4ff52fc1151d",
+    "event_type": "request_quote",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "7a743ad7-e851-49c6-82a3-6eef5deeb129",
+    "event_type": "save_config",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "cf5b7878-d917-43be-be67-c02a6ab1eb21",
+    "event_type": "view_vehicle",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "e84e5a08-dbd1-41cb-9df4-a937efb60f43",
+    "event_type": "view_vehicle",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "f084a02e-b645-49d3-9402-282554bf41e4",
+    "event_type": "start_config",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "b3b01727-a745-4d43-b28b-855490ab934a",
+    "event_type": "view_vehicle",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "2990c26a-4aa6-467b-8300-e272ae839613",
+    "event_type": "view_vehicle",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "e7d25d85-b97d-40ad-8148-e79cdc6904bd",
+    "event_type": "view_vehicle",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "a471adfb-73dc-4f0f-9432-7bc7da523987",
+    "event_type": "view_vehicle",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "1d191a91-45e9-411b-9e53-56d3b89970d3",
+    "event_type": "request_quote",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "a305f484-da14-4940-97d8-17192a1fdfbc",
+    "event_type": "save_config",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "5640ad2c-adef-4bc0-808b-a0f3c50d9d8e",
+    "event_type": "save_config",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "8fec6f47-e3d1-4ad2-8abe-9c2373c95abd",
+    "event_type": "request_quote",
+    "user_id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "properties": {
+      "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "02400c9a-9f96-420b-9a3c-4e4d3e4b466f",
+    "event_type": "request_quote",
+    "user_id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "properties": {
+      "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "507bd6e9-a4db-4863-a46a-46812f39b2d7",
+    "event_type": "view_vehicle",
+    "user_id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "properties": {
+      "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "6d847603-645d-44d0-bb8f-0b438be109f8",
+    "event_type": "view_vehicle",
+    "user_id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "properties": {
+      "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  },
+  {
+    "id": "6441754f-f289-43f3-8b52-8da968ce8bd4",
+    "event_type": "start_config",
+    "user_id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "properties": {
+      "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1"
+    },
+    "occurred_at": "2026-06-14T10:06:26.970064Z"
+  }
+]

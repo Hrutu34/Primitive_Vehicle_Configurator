@@ -1,0 +1,162 @@
+[
+  {
+    "id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "brand": "Aurora",
+    "model": "Aurora A5-2026",
+    "category": "SUV",
+    "base_price": 49999,
+    "sku": "AUR-2679",
+    "metadata": {
+      "assets": {
+        "glb": "assets/aurora/Aurora_A5-2026/model.glb",
+        "hdr": "assets/aurora/Aurora_A5-2026/env.hdr",
+        "thumbnail": "assets/aurora/Aurora_A5-2026/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.965608Z"
+  },
+  {
+    "id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "brand": "Aurora",
+    "model": "Aurora GT1-2026",
+    "category": "SUV",
+    "base_price": 39999,
+    "sku": "AUR-4811",
+    "metadata": {
+      "assets": {
+        "glb": "assets/aurora/Aurora_GT1-2026/model.glb",
+        "hdr": "assets/aurora/Aurora_GT1-2026/env.hdr",
+        "thumbnail": "assets/aurora/Aurora_GT1-2026/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.965608Z"
+  },
+  {
+    "id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "brand": "Aurora",
+    "model": "Aurora S9-2027",
+    "category": "Coupe",
+    "base_price": 49999,
+    "sku": "AUR-5557",
+    "metadata": {
+      "assets": {
+        "glb": "assets/aurora/Aurora_S9-2027/model.glb",
+        "hdr": "assets/aurora/Aurora_S9-2027/env.hdr",
+        "thumbnail": "assets/aurora/Aurora_S9-2027/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "brand": "Aurora",
+    "model": "Aurora S7-2027",
+    "category": "SUV",
+    "base_price": 59999,
+    "sku": "AUR-4527",
+    "metadata": {
+      "assets": {
+        "glb": "assets/aurora/Aurora_S7-2027/model.glb",
+        "hdr": "assets/aurora/Aurora_S7-2027/env.hdr",
+        "thumbnail": "assets/aurora/Aurora_S7-2027/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "brand": "Orion",
+    "model": "Orion A2-2027",
+    "category": "Hatchback",
+    "base_price": 39999,
+    "sku": "ORI-6635",
+    "metadata": {
+      "assets": {
+        "glb": "assets/orion/Orion_A2-2027/model.glb",
+        "hdr": "assets/orion/Orion_A2-2027/env.hdr",
+        "thumbnail": "assets/orion/Orion_A2-2027/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "brand": "Orion",
+    "model": "Orion A8-2026",
+    "category": "Sedan",
+    "base_price": 74999,
+    "sku": "ORI-5803",
+    "metadata": {
+      "assets": {
+        "glb": "assets/orion/Orion_A8-2026/model.glb",
+        "hdr": "assets/orion/Orion_A8-2026/env.hdr",
+        "thumbnail": "assets/orion/Orion_A8-2026/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "brand": "Orion",
+    "model": "Orion S2-2026",
+    "category": "Hatchback",
+    "base_price": 49999,
+    "sku": "ORI-2307",
+    "metadata": {
+      "assets": {
+        "glb": "assets/orion/Orion_S2-2026/model.glb",
+        "hdr": "assets/orion/Orion_S2-2026/env.hdr",
+        "thumbnail": "assets/orion/Orion_S2-2026/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "brand": "Vantus",
+    "model": "Vantus A7-2027",
+    "category": "EV",
+    "base_price": 74999,
+    "sku": "VAN-6977",
+    "metadata": {
+      "assets": {
+        "glb": "assets/vantus/Vantus_A7-2027/model.glb",
+        "hdr": "assets/vantus/Vantus_A7-2027/env.hdr",
+        "thumbnail": "assets/vantus/Vantus_A7-2027/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "brand": "Vantus",
+    "model": "Vantus X6-2026",
+    "category": "EV",
+    "base_price": 59999,
+    "sku": "VAN-2169",
+    "metadata": {
+      "assets": {
+        "glb": "assets/vantus/Vantus_X6-2026/model.glb",
+        "hdr": "assets/vantus/Vantus_X6-2026/env.hdr",
+        "thumbnail": "assets/vantus/Vantus_X6-2026/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "brand": "Vantus",
+    "model": "Vantus S3-2027",
+    "category": "Hatchback",
+    "base_price": 74999,
+    "sku": "VAN-4598",
+    "metadata": {
+      "assets": {
+        "glb": "assets/vantus/Vantus_S3-2027/model.glb",
+        "hdr": "assets/vantus/Vantus_S3-2027/env.hdr",
+        "thumbnail": "assets/vantus/Vantus_S3-2027/thumb.jpg"
+      }
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  }
+]

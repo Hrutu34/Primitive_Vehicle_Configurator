@@ -1,0 +1,63 @@
+[
+  {
+    "id": "80cc597d-678f-4072-a07b-1b545d4d1df0",
+    "email": "user1@example.com",
+    "password_hash": "<hashed_password>",
+    "full_name": "User 1",
+    "is_active": true,
+    "is_email_verified": true,
+    "created_at": "2026-06-14T10:06:26.969063Z",
+    "roles": [
+      "ADMIN",
+      "USER"
+    ]
+  },
+  {
+    "id": "7ebee82e-708d-47de-8a3d-1a4371fa7b39",
+    "email": "user2@example.com",
+    "password_hash": "<hashed_password>",
+    "full_name": "User 2",
+    "is_active": true,
+    "is_email_verified": true,
+    "created_at": "2026-06-14T10:06:26.969063Z",
+    "roles": [
+      "USER"
+    ]
+  },
+  {
+    "id": "d459abc9-b798-453a-84fb-e8be315f220c",
+    "email": "user3@example.com",
+    "password_hash": "<hashed_password>",
+    "full_name": "User 3",
+    "is_active": true,
+    "is_email_verified": true,
+    "created_at": "2026-06-14T10:06:26.969063Z",
+    "roles": [
+      "USER"
+    ]
+  },
+  {
+    "id": "0b1feebf-28b6-480d-814c-fa6db79af254",
+    "email": "user4@example.com",
+    "password_hash": "<hashed_password>",
+    "full_name": "User 4",
+    "is_active": true,
+    "is_email_verified": true,
+    "created_at": "2026-06-14T10:06:26.969063Z",
+    "roles": [
+      "USER"
+    ]
+  },
+  {
+    "id": "57e0df37-a0e6-4614-a1c8-295159e43135",
+    "email": "user5@example.com",
+    "password_hash": "<hashed_password>",
+    "full_name": "User 5",
+    "is_active": true,
+    "is_email_verified": true,
+    "created_at": "2026-06-14T10:06:26.969063Z",
+    "roles": [
+      "USER"
+    ]
+  }
+]

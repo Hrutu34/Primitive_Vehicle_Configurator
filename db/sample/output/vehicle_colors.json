@@ -1,0 +1,482 @@
+[
+  {
+    "id": "46de1b71-445b-4fe4-9d4e-7c5566bfbfd8",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "a6ec3ff3-8b0f-4357-b8b0-fb3b8f25cbcd",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "0fcc7121-237b-49ca-8544-2879e47bd9e7",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "c2c050f1-57cb-4c39-8c55-a46ab1e1c08b",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "c008b8e7-e026-4eb9-a286-08ed1eda37d2",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "f7cf7fea-0965-4e03-9c13-37f9019fea4f",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "4969e33b-5b9d-460e-bd31-1b1295776d39",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "fd135753-b3fb-4947-83cc-4ee6657d4427",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "6f44144e-e8da-427b-bb21-a580b67005e1",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "2e7ecd76-bcc1-4e20-8eb5-d88350c1dfde",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "2f69732f-ccba-45ff-87e9-03af70397f70",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "3daa5adb-a905-4706-bca8-6042eef7e2f5",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "a757bb27-11a3-40b5-af60-c32ac1efbed8",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "3deb4b41-57a3-4de3-a20c-630db09f7fab",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "d8d41a13-3794-402b-a1f2-f3cdd90b73f3",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "27eac774-8c08-4e47-b779-14107968040e",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "09d7cc08-20ce-490c-b219-44fa23482558",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "01eb9441-5d84-48c9-9b65-6b2c787e95c1",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "f13b1c3c-920b-4097-b7dd-1911f3445d46",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "78832451-5e35-41e7-a17c-64898ef0bcff",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "362a8618-6791-4e31-9e99-de97a49eb8f9",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "6bb2c2e9-1b05-49b1-997d-789e3310e043",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "2160d2b4-a241-4517-be74-ed66035572ce",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "0b588a80-5d37-4ed5-9d35-80937297a8ed",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "b3a97419-1704-4044-b46e-958a417b70d3",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "74189c11-50fd-42b7-88ca-ff0df98e6751",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "09a9f6c0-7bcd-4284-a32d-4190091227b7",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "d7ad108a-3c9a-4a5f-aa0a-2b679b02d27d",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "46eb8df2-f26c-4486-8f69-c9fad2ab0b0a",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "739fd56e-527f-424d-948f-03e6b933908a",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "41b0f550-c14e-4f76-bd7c-3715e6c6fb9c",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "4bf0e132-e16c-40ae-86ce-7d4e55e8197c",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "2a45e171-f12c-4b1f-b117-98d67ba8df34",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "532623f8-f351-445e-b9cb-d686bfadc05c",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "15bf74ff-ba4e-4824-9ca9-a7f7cc16851a",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "72264827-cd03-4700-8b75-a2133627b710",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "ee047483-6569-4ec1-8974-a6022e08c464",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Arctic White",
+    "type": "solid",
+    "price": 0,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "d71fe229-e906-4568-9e7d-8c55004f2e9e",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Graphite Metallic",
+    "type": "metallic",
+    "price": 1250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "756ab320-e679-48be-9fa5-f238a0f2ea99",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Matte Onyx",
+    "type": "matte",
+    "price": 1750,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "8a419470-40fa-4ea9-8aca-2d6981813180",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Sunset Pearl",
+    "type": "pearlescent",
+    "price": 2250,
+    "material": {
+      "roughness": 0.5,
+      "metalness": 0.1
+    },
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "0c700d15-6e85-4279-8301-985f9257fea2",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "dce469d9-1b4c-4452-8fb1-33499fbb4961",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "ffb2ebee-a820-4ec2-b662-0b99666bf7c1",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "eba46f06-029b-4e19-bd79-1a47ddc50d8e",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "cbd67464-1aaf-4a81-810b-197f1275f3df",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "7e533701-9779-4c55-a159-1fa0b616418a",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "216577fd-6ff3-4596-a026-e822659e24aa",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "b02147fb-4da5-40af-bd78-76cf628af6cf",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "3492aaf1-91a5-452b-8f0f-ebf6d7d5de43",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "3604b74a-451c-479f-8aee-9dfb39485208",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "19cc5173-e3de-48a0-90c0-a61f46ed7c27",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "0b393bbf-e0ce-4c10-9cf2-f64a6d8bcda0",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "de7b0eb1-6389-4f6a-a5bf-7a9f5c601dbf",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "859e26e1-52a4-472a-bd5e-10421d59da95",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "57272623-dbe2-47d0-ac76-45de81ed628f",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "9cd7d28c-f7d9-49bd-9d1d-5d3c138faafa",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "57b0492f-19e7-402e-a948-a6ae9a9adcec",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "2e8e5567-d875-48c3-be6f-d6f3668e6134",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "44ada0bc-8906-404c-ac38-516f05875e10",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "7b290574-e1dc-4b0a-9d50-09fb9857678a",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "4a10d758-4693-416a-8102-1b37d6822f6e",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "6d627247-e858-4da2-bbbf-a2a1374a0420",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "8a37c921-f26c-4584-89e6-53fde6fe8a49",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "c5d3c586-a121-4463-ba8a-cbcf09a6595c",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "ddae72a7-bc2b-4462-aa58-dfc78e083a0b",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "6fc39514-edf6-48d6-9d06-f3f4c042964f",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "f5ee7877-0453-470a-8e2a-36aeb0880a1f",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "cec798e9-af40-4ba6-b9d6-28425bb236e7",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Roof Rack",
+    "price": 350,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "35a563d7-063e-4edc-b2f3-534a63ca1e58",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "Carbon Spoiler",
+    "price": 800,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "d5b661d2-e748-4ccd-823c-fbb24c120355",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "All-Weather Mats",
+    "price": 150,
+    "metadata": {},
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "a8310007-50f3-4e8e-8d2a-50e93a135b46",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "5e14b981-7195-45d7-9daa-5f86ae7d3205",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "08eee261-51b9-45e6-8562-8928a8ff6034",
+    "vehicle_id": "85941640-c21e-4df9-aad1-1e9041cb1c9a",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "23fe5370-04d9-4a4e-92b4-99722ca04d66",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "c525ba73-046c-4ac9-81b0-b15b2ec25913",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "eafe32a0-bb3e-4820-97ac-fe42fe9e1e38",
+    "vehicle_id": "af07a98b-49e8-4217-9b66-627c2fce017f",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "404600cd-94c6-42e6-862c-162ee26cc698",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "fd3713f0-6d7b-4540-987a-41faee0ebd35",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "866dcb71-b780-4298-a9db-61a9c57880ba",
+    "vehicle_id": "f53a65fc-9348-40fb-9623-b95bdd9f5ca6",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.966067Z"
+  },
+  {
+    "id": "81718de8-9369-4706-8b1e-36275b26fd10",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "3655b2fd-9a20-48f4-8a0c-3ac6b63de156",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "dee95142-6452-4e7f-a280-dc4ad66ed25e",
+    "vehicle_id": "66c6fd7f-0fb9-4e03-9748-47adeff63e54",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "372bafba-8760-432b-b34f-746d98090077",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "b9f8dad0-5385-4a9e-a052-752240e3b20f",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "e7a9dd8a-a962-43ec-bb46-665cd8b9e341",
+    "vehicle_id": "d5884705-7c6a-4bd9-928a-b31f59faffe1",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.967065Z"
+  },
+  {
+    "id": "8100d826-286b-41a8-992c-b5d74ddc449a",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "f4100e08-72c1-45cf-a02d-444287c5783b",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "a3716d8f-d2e8-46ae-904f-9d968e14d90b",
+    "vehicle_id": "56c5d434-fa5a-4c09-8406-f5ae70b8c159",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "831396ba-5f45-4c0a-b3bf-892ca0f11768",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "dee5f941-3036-4b05-be25-9acc7979adb9",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "9edb3c16-1ef0-4020-a376-e6c2bb7ff869",
+    "vehicle_id": "642730d9-005b-41a6-97cf-a9eb139a512e",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "a9c9509c-c943-440f-98d3-debe38138d99",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "7dec589a-3718-4d16-b967-514829e9d9a1",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "ac4606f3-38b9-4e11-8b15-6d9d4c9ad81c",
+    "vehicle_id": "689e33ac-57c0-422c-ba80-efedb83c27a3",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "5279c21d-0ef9-48e2-b04a-10fdf383bbaa",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "11e3a0d0-0898-4b88-a154-864f67a7380e",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "14ee8e7b-3db7-4e1b-94e0-79a8886a829d",
+    "vehicle_id": "4cd415a6-6cfa-4c6e-ab1b-4d115ec9a70d",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.968065Z"
+  },
+  {
+    "id": "ba27e758-3a68-4cfb-836d-35b1bbc4138b",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "18in Standard",
+    "diameter": 18,
+    "price": 0,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "69990f69-2b4f-48fb-9a8f-49ac3a77449b",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "19in Sport",
+    "diameter": 19,
+    "price": 1200,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  },
+  {
+    "id": "9e892843-7119-4121-8275-9754bd39d941",
+    "vehicle_id": "6aabeda3-9c09-476e-98cc-1a82518a6404",
+    "name": "20in Performance",
+    "diameter": 20,
+    "price": 2500,
+    "created_at": "2026-06-14T10:06:26.969063Z"
+  }
+]
