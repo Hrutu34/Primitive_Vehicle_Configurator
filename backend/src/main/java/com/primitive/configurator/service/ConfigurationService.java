@@ -8,9 +8,13 @@ import com.primitive.configurator.domain.SavedConfiguration;
 import com.primitive.configurator.domain.Vehicle;
 import com.primitive.configurator.repository.SavedConfigurationRepository;
 import com.primitive.configurator.repository.VehicleRepository;
+
+import jakarta.persistence.EntityNotFoundException;
+
 import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;
+import java.time.LocalDateTime;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;
@@ -71,13 +75,23 @@ public class ConfigurationService {
         return resp;
     }
 
-    public SavedConfiguration saveConfiguration(ConfigurationRequest req) {
-        ConfigurationResponse pricing = priceConfiguration(req);
-        SavedConfiguration s = new SavedConfiguration();
-        s.setVehicleId(req.getVehicleId());
-        try { s.setSelections(objectMapper.writeValueAsString(req.getSelections())); } catch (Exception e) { s.setSelections("{}"); }
-        s.setTotalPrice(pricing.getTotalPrice());
-        return savedConfigurationRepository.save(s);
+    @Transactional
+    public ConfigurationResponse saveConfiguration(ConfigurationRequest req, User currentUser) {
+        Vehicle vehicle = vehicleRepository.findById(req.getVehicleId())
+            .orElseThrow(() -> new EntityNotFoundException("Vehicle not found with ID: " + req.getVehicleId()));
+
+        SavedConfiguration config = new SavedConfiguration();
+        config.setUser(currentUser);
+        config.setVehicle(vehicle);
+        config.setColor(req.getColor());
+        config.setWheels(req.getWheels());
+        config.setInterior(req.getInterior());
+        config.setPackageOption(req.getPackageOption());
+        config.setTotalPrice(calculatePrice(vehicle, req));
+        config.setCreatedAt(LocalDateTime.now());
+
+        SavedConfiguration saved = savedConfigurationRepository.save(config);
+        return mapToDto(saved);
     }
 
     @Nullable
