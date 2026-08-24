@@ -12,7 +12,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.math.BigDecimal;
-import java.time.OffsetDateTime;
+import java.util.Objects;
 
 @Service
 public class ConfigurationService {
@@ -27,32 +27,93 @@ public class ConfigurationService {
     }
 
     @Transactional
-    public ConfigurationResponse saveConfiguration(ConfigurationRequest req, User currentUser) {
-        Vehicle vehicle = vehicleRepository.findById(req.vehicleId()) // or req.getVehicleId() if using getters
+    public SavedConfiguration saveConfiguration(ConfigurationRequest req, User currentUser) {
+        if (req.getVehicleId() == null) {
+            throw new EntityNotFoundException("Vehicle ID is required");
+        }
+        
+        String vehicleId = Objects.requireNonNull(req.getVehicleId());
+        Vehicle vehicle = vehicleRepository.findById(vehicleId)
             .orElseThrow(() -> new EntityNotFoundException("Vehicle not found"));
 
         SavedConfiguration config = new SavedConfiguration();
-        config.setUser(currentUser);
-        config.setVehicle(vehicle);
+        config.setVehicleId(vehicle.getId());
         
-        // Use OffsetDateTime instead of LocalDateTime
-        config.setCreatedAt(OffsetDateTime.now());
-
-        // Map whatever fields are in your ConfigurationRequest record/class
-        // e.g. if using a raw configuration string/JSON or individual options:
-        if (req.configurationData() != null) {
-            config.setConfigurationData(req.configurationData());
+        // Convert selections map to JSON string for storage
+        if (req.getSelections() != null) {
+            config.setSelections(convertSelectionsToJson(req.getSelections()));
+            config.setTotalPrice(calculatePrice(vehicle.getBasePrice(), req.getSelections()));
+        } else {
+            config.setTotalPrice(vehicle.getBasePrice());
         }
 
-        SavedConfiguration saved = savedConfigurationRepository.save(config);
-        return mapToDto(saved);
+        return savedConfigurationRepository.save(config);
     }
 
-    private ConfigurationResponse mapToDto(SavedConfiguration entity) {
-        return new ConfigurationResponse(
-            entity.getId(),
-            entity.getVehicle().getId(),
-            entity.getCreatedAt()
-        );
+    public ConfigurationResponse priceConfiguration(ConfigurationRequest req) {
+        if (req.getVehicleId() == null) {
+            throw new EntityNotFoundException("Vehicle ID is required");
+        }
+        
+        String vehicleId = Objects.requireNonNull(req.getVehicleId());
+        Vehicle vehicle = vehicleRepository.findById(vehicleId)
+            .orElseThrow(() -> new EntityNotFoundException("Vehicle not found"));
+        
+        // Calculate total price based on vehicle and selections
+        BigDecimal totalPrice = vehicle.getBasePrice();
+        java.util.Map<String, BigDecimal> breakdown = new java.util.HashMap<>();
+        
+        if (req.getSelections() != null) {
+            totalPrice = calculatePrice(totalPrice, req.getSelections());
+            breakdown = calculateBreakdown(vehicle.getBasePrice(), req.getSelections());
+        }
+        
+        ConfigurationResponse response = new ConfigurationResponse();
+        response.setBasePrice(vehicle.getBasePrice());
+        response.setTotalPrice(totalPrice);
+        response.setBreakdown(breakdown);
+        return response;
+    }
+
+    public SavedConfiguration findSaved(String id) {
+        if (id == null) {
+            return null;
+        }
+        return savedConfigurationRepository.findById(id).orElse(null);
+    }
+
+    public String getVehicleMetadata(String vehicleId) {
+        if (vehicleId == null) {
+            return null;
+        }
+        
+        java.util.Optional<Vehicle> vehicle = vehicleRepository.findById(vehicleId);
+        if (vehicle.isPresent()) {
+            return vehicle.get().getMetadata();
+        }
+        return null;
+    }
+
+    private String convertSelectionsToJson(java.util.Map<String, String> selections) {
+        try {
+            com.fasterxml.jackson.databind.ObjectMapper mapper = new com.fasterxml.jackson.databind.ObjectMapper();
+            return mapper.writeValueAsString(selections);
+        } catch (Exception e) {
+            return "{}";
+        }
+    }
+
+    private BigDecimal calculatePrice(BigDecimal basePrice, java.util.Map<String, String> selections) {
+        // Add logic to calculate additional costs from selections
+        BigDecimal total = basePrice;
+        // For now, just return base price - implement logic as needed based on selection rules
+        return total;
+    }
+
+    private java.util.Map<String, BigDecimal> calculateBreakdown(BigDecimal basePrice, java.util.Map<String, String> selections) {
+        java.util.Map<String, BigDecimal> breakdown = new java.util.HashMap<>();
+        breakdown.put("base", basePrice);
+        // Add additional cost breakdowns here as needed
+        return breakdown;
     }
 }

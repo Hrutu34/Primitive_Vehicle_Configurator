@@ -62,4 +62,16 @@ public class JwtUtil {
             return false;
         }
     }
+
+    public String validateTokenAndGetUsername(String token) {
+        try {
+            if (isTokenValid(token)) {
+                Claims claims = parseToken(token);
+                return claims.getSubject();
+            }
+            return null;
+        } catch (Exception ex) {
+            return null;
+        }
+    }
 }
