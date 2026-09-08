@@ -21,5 +21,3 @@ Run locally (once scaffolded)
 # start containers (when docker-compose present)
 docker compose up --build
 ```
-
-Ask me to proceed and I'll scaffold the Spring Boot project and initial frontend viewer next.
